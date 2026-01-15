@@ -1,0 +1,17 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual Environments
+venv/
+env/
+.env
+
+# Project Specific (IMPORTANT: Keeps your photos private)
+captures/
+*.jpg
+*.png
+
+# OS System files
+.DS_Store
+Thumbs.db
